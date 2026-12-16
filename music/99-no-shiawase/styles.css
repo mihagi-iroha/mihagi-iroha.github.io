@@ -1,4 +1,171 @@
 :root {
+  color-scheme: light;
+  --ink: #46405e;
+  --muted: #665772;
+  --line: #d2c5dc;
+  --paper: #faf8fc;
+  font-family: 'Yu Mincho', 'Hiragino Mincho ProN', 'Noto Serif JP', serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(ellipse at 18% 18%, #fff, transparent 55%),
+    linear-gradient(180deg, #f8f3fa, #f4eef8 65%, #e9def0);
+  line-height: 1.75;
+}
+
+.page-width {
+  width: min(1120px, calc(100% - clamp(36px, 8vw, 112px)));
+  margin-inline: auto;
+}
+
+.site-header {
+  border-bottom: 1px solid var(--line);
+  background: #faf8fbe8;
+}
+
+.header-inner {
+  display: flex;
+  min-height: 60px;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 20px;
+  padding-block: 8px;
+  font-size: 0.9375rem;
+  letter-spacing: 0.1em;
+}
+
+.site-name {
+  color: var(--muted);
+}
+
+.header-inner a {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  color: inherit;
+  text-underline-offset: 0.32em;
+  text-decoration-color: #857391;
+}
+
+a:focus-visible, audio:focus-visible {
+  outline: 2px solid #756a8b;
+  outline-offset: 4px;
+}
+
+main {
+  padding-bottom: clamp(44px, 8vw, 100px);
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: clamp(24px, 5vw, 64px);
+  padding-block: clamp(32px, 5.5vw, 72px) clamp(28px, 4.5vw, 52px);
+}
+
+.eyebrow, .track-context {
+  margin: 0 0 0.45rem;
+  color: var(--muted);
+  font-size: 0.875rem;
+  letter-spacing: 0.12em;
+}
+
+.eyebrow {
+  margin-bottom: 0.85rem;
+  letter-spacing: 0.22em;
+}
+
+h1, h2 {
+  margin: 0;
+  font-weight: 400;
+  line-height: 1.45;
+}
+
+h1 {
+  font-size: clamp(1.85rem, 3.7vw, 3.3rem);
+  letter-spacing: 0.07em;
+}
+
+.hero-art {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #fff;
+  box-shadow: 0 12px 38px #64516b1a;
+}
+
+.track-list {
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--line);
+  list-style: none;
+}
+
+.track {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: 12px clamp(24px, 5vw, 64px);
+  min-height: 86px;
+  padding-block: 18px;
+  border-bottom: 1px solid var(--line);
+}
+
+.track h2 {
+  font-size: clamp(1.125rem, 2.2vw, 1.5rem);
+  letter-spacing: 0.07em;
+}
+
+.track audio {
+  display: block;
+  width: 100%;
+  min-width: 0;
+}
+
+.coming-soon {
+  justify-self: end;
+  margin: 0;
+  color: var(--muted);
+  font-family: Georgia, serif;
+  font-size: 0.9375rem;
+  letter-spacing: 0.08em;
+}
+
+@media (max-width: 700px) {
+  .hero, .track {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hero {
+    gap: 22px;
+  }
+
+  .track {
+    gap: 8px;
+  }
+
+  .track audio {
+    margin-top: 6px;
+  }
+
+  .coming-soon {
+    justify-self: start;
+  }
+}
+
+/* 99の幸せ page colors and layout */
+:root {
   --ink: #493e3b;
   --muted: #716271;
   --line: #c7b9c6;
