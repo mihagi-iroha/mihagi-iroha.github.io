@@ -1,0 +1,14 @@
+:root {
+  --ink: #493e3b;
+  --muted: #716271;
+  --line: #c7b9c6;
+  --paper: #faf7f2;
+}
+
+body { background: linear-gradient(180deg, var(--paper), #f3eee8 65%, #ede6ee); }
+.site-header { background: var(--paper); }
+.artist { margin: 0.5rem 0 1.5rem; color: var(--muted); }
+.song-description p { margin: 0.65em 0; }
+.hero-art { max-width: 460px; justify-self: center; }
+.work-link a { color: inherit; text-underline-offset: 0.3em; }
+.work-link { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; }

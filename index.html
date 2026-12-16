@@ -26,10 +26,13 @@
       line-height: 2;
     }
     .label {
-      color: #8c79ad;
+      color: #75618e;
       font-size: 12px;
       letter-spacing: 0.2em;
     }
+    nav h2 { margin: 2rem 0 0.5rem; font-size: 1rem; }
+    nav ul { margin: 0; padding: 0; list-style: none; }
+    nav a { display: inline-block; padding: 0.65rem; color: inherit; text-underline-offset: 0.25em; }
   </style>
 </head>
 <body>
@@ -37,7 +40,12 @@
     <p class="label">MIHAGI IROHA</p>
     <h1>三萩いろはの創作世界</h1>
     <p>20年前の私を、AIと知識で迎えにきた。</p>
-    <p>Coming soon...</p>
+    <nav aria-labelledby="works">
+      <h2 id="works">作品一覧</h2>
+      <ul>
+        <li><a href="./stories/99-no-shiawase/index.html">99の幸せ</a></li>
+      </ul>
+    </nav>
   </main>
 </body>
 </html>
